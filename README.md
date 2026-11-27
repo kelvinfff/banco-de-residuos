@@ -238,3 +238,13 @@ Do pitch: planos para empresas (mais anúncios, filtros avançados, relatórios)
 | Frontend | João Pedro Carvalho, Kathleen Beatriz Loiola |
 
 Docente: Luirys Silva.
+
+## Deploy do frontend no Vercel
+
+1. Importe o repositório no Vercel e defina **Root Directory = `apps/web`**.
+2. Configure a variável **`API_URL`** com a URL pública HTTPS da API (Production e Preview).
+   O Next.js repassa `/api/*` e `/uploads/*` para ela, então não é preciso configurar CORS.
+3. Na API, use `COOKIE_SECURE=true`.
+
+A API (Express + Postgres) precisa estar hospedada em outro serviço, com disco persistente para `UPLOAD_DIR`.
+Pela CLI: `npx vercel login`, depois `npx vercel --prod` dentro de `apps/web`.

@@ -7,7 +7,8 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   // Gera um servidor enxuto em .next/standalone, usado pela imagem Docker.
-  output: "standalone",
+  // No Vercel (VERCEL=1) o build padrão é usado.
+  output: process.env.VERCEL ? undefined : "standalone",
   poweredByHeader: false,
   // Cabeçalhos de segurança para todas as páginas.
   async headers() {
