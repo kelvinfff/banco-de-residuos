@@ -60,7 +60,7 @@ function Lista() {
             const editavel = anuncio.status !== "ENCERRADO" && anuncio.status !== "SUSPENSO";
             return (
               <li key={anuncio.id} className="flex flex-col gap-4 rounded-xl border border-areia-200 bg-white p-4 sm:flex-row sm:items-center">
-                <CapaAnuncio foto={anuncio.fotos[0]} categoria={anuncio.categoria} titulo={anuncio.titulo} className="aspect-[16/10] w-full shrink-0 rounded-lg sm:w-36" />
+                <CapaAnuncio foto={anuncio.fotos[0]} categoria={anuncio.categoria} cultura={anuncio.cultura} titulo={anuncio.titulo} className="aspect-[16/10] w-full shrink-0 rounded-lg sm:w-36" />
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-2">
                     <SeloAnuncio status={anuncio.status} />

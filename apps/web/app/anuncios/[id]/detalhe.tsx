@@ -82,7 +82,7 @@ export function DetalheAnuncio() {
 
       <div className="mt-4 grid gap-8 lg:grid-cols-[1.5fr_1fr]">
         <div className="min-w-0">
-          <CapaAnuncio foto={foto} categoria={anuncio.categoria} titulo={anuncio.titulo} className={cx("w-full rounded-xl", foto ? "aspect-[16/10]" : "aspect-[16/6]")} />
+          <CapaAnuncio foto={foto} categoria={anuncio.categoria} cultura={anuncio.cultura} titulo={anuncio.titulo} className={cx("w-full rounded-xl", foto ? "aspect-[16/10]" : "aspect-[16/6]")} />
           {anuncio.fotos.length > 1 && (
             <ul role="list" className="mt-3 flex gap-2 overflow-x-auto pb-1">
               {anuncio.fotos.map((f, i) => (

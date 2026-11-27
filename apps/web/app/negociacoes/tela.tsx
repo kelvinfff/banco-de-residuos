@@ -56,7 +56,7 @@ function Lista() {
             const oferta = n.ultimaOferta;
             return (
               <li key={n.id} className="relative flex flex-col gap-4 rounded-xl border border-areia-200 bg-white p-4 transition-colors hover:border-brand-300 sm:flex-row sm:items-center">
-                <CapaAnuncio foto={n.anuncio.fotos[0]} categoria={n.anuncio.categoria} titulo={n.anuncio.titulo} className="hidden size-20 shrink-0 rounded-lg sm:flex" />
+                <CapaAnuncio foto={n.anuncio.fotos[0]} categoria={n.anuncio.categoria} cultura={n.anuncio.cultura} titulo={n.anuncio.titulo} className="hidden size-20 shrink-0 rounded-lg sm:flex" />
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-2">
                     <SeloNegociacao status={n.status} />

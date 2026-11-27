@@ -9,7 +9,7 @@ import { Esqueleto, Selo } from "./feedback";
 export function CartaoAnuncio({ anuncio }: { anuncio: Anuncio }) {
   return (
     <article className="group relative flex flex-col overflow-hidden rounded-xl border border-areia-200 bg-white transition-colors hover:border-brand-300">
-      <CapaAnuncio foto={anuncio.fotos[0]} categoria={anuncio.categoria} titulo={anuncio.titulo} className="aspect-[16/10] w-full" />
+      <CapaAnuncio foto={anuncio.fotos[0]} categoria={anuncio.categoria} cultura={anuncio.cultura} titulo={anuncio.titulo} className="aspect-[16/10] w-full" />
       <div className="flex flex-1 flex-col p-4">
         <div className="flex flex-wrap gap-1.5">
           <Selo tom="verde">{anuncio.categoria.nome}</Selo>

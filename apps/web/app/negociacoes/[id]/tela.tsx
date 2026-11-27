@@ -252,7 +252,7 @@ function Conversa({ usuario }: { usuario: Usuario }) {
 
         <aside className="space-y-4">
           <Cartao className="overflow-hidden">
-            <CapaAnuncio foto={anuncio.fotos[0]} categoria={anuncio.categoria} titulo={anuncio.titulo} className="aspect-[16/9] w-full" />
+            <CapaAnuncio foto={anuncio.fotos[0]} categoria={anuncio.categoria} cultura={anuncio.cultura} titulo={anuncio.titulo} className="aspect-[16/9] w-full" />
             <div className="p-4">
               <h2 className="font-sans text-sm font-semibold tracking-normal text-tinta-suave">Anúncio</h2>
               <Link href={`/anuncios/${anuncio.id}`} className="font-semibold hover:text-brand-700 hover:underline">

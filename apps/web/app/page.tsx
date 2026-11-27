@@ -39,7 +39,7 @@ export default function PaginaInicial() {
           <div className="min-w-0">
             <p className="text-sm font-semibold tracking-wide text-manga-300 uppercase">Vale do São Francisco</p>
             <h1 className="mt-3 text-4xl leading-[1.05] font-bold text-balance sm:text-5xl">
-              Resíduos do campo viram novas oportunidades de negócio.
+              Não jogue fora: seu resíduo tem comprador.
             </h1>
             <p className="mt-4 max-w-xl text-lg text-brand-100">
               Cascas, bagaços, sementes e frutas fora do padrão têm valor para alguém perto de você. O Banco de
